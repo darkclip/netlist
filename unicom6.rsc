@@ -17,6 +17,7 @@ add address=2400:cb80:e2e::/47 list=List_Unicom
 add address=2400:cb80:e30::/44 list=List_Unicom
 add address=2400:cb80:e40::/44 list=List_Unicom
 add address=2400:f720::/32 list=List_Unicom
+add address=2400:fe00::/32 list=List_Unicom
 add address=2401:18ef:1000::/44 list=List_Unicom
 add address=2401:1d40:100::/48 list=List_Unicom
 add address=2401:1d40:f21::/48 list=List_Unicom

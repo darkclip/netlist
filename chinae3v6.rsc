@@ -671,7 +671,6 @@ add address=2400:fb60::/32 list=List_ChinaE3
 add address=2400:fbc0::/32 list=List_ChinaE3
 add address=2400:fc40::/32 list=List_ChinaE3
 add address=2400:fcc0::/32 list=List_ChinaE3
-add address=2400:fe00::/32 list=List_ChinaE3
 add address=2401:20:100::/40 list=List_ChinaE3
 add address=2401:20:200::/39 list=List_ChinaE3
 add address=2401:20:400::/38 list=List_ChinaE3

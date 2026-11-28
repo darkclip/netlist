@@ -896,6 +896,7 @@ add address=203.212.12.0/22 list=List_Mobile
 add address=210.5.22.0/24 list=List_Mobile
 add address=210.5.144.0/24 list=List_Mobile
 add address=210.5.150.0/23 list=List_Mobile
+add address=210.5.153.0/24 list=List_Mobile
 add address=210.5.155.0/24 list=List_Mobile
 add address=210.14.128.0/19 list=List_Mobile
 add address=210.73.208.0/20 list=List_Mobile
