@@ -1014,7 +1014,10 @@ add address=59.82.8.0/21 list=List_ChinaE3
 add address=59.82.16.0/20 list=List_ChinaE3
 add address=59.82.32.0/19 list=List_ChinaE3
 add address=59.82.64.0/19 list=List_ChinaE3
-add address=59.82.96.0/20 list=List_ChinaE3
+add address=59.82.96.0/22 list=List_ChinaE3
+add address=59.82.100.0/24 list=List_ChinaE3
+add address=59.82.102.0/23 list=List_ChinaE3
+add address=59.82.104.0/21 list=List_ChinaE3
 add address=59.82.112.0/21 list=List_ChinaE3
 add address=59.82.120.0/22 list=List_ChinaE3
 add address=59.82.125.0/24 list=List_ChinaE3

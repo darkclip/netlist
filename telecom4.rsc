@@ -1890,7 +1890,6 @@ add address=156.107.160.0/23 list=List_Telecom
 add address=156.107.170.0/24 list=List_Telecom
 add address=156.107.179.0/24 list=List_Telecom
 add address=156.107.181.0/24 list=List_Telecom
-add address=156.239.237.0/24 list=List_Telecom
 add address=157.119.28.0/22 list=List_Telecom
 add address=157.119.172.0/22 list=List_Telecom
 add address=158.26.192.0/24 list=List_Telecom
