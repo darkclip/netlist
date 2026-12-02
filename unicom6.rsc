@@ -57,7 +57,6 @@ add address=2401:71c0::/48 list=List_Unicom
 add address=2401:7660::/48 list=List_Unicom
 add address=2401:7700::/32 list=List_Unicom
 add address=2401:a140:1::/48 list=List_Unicom
-add address=2401:b180:3003::/48 list=List_Unicom
 add address=2401:b180:8002::/48 list=List_Unicom
 add address=2401:b400::/45 list=List_Unicom
 add address=2401:b400:14::/48 list=List_Unicom
@@ -125,6 +124,7 @@ add address=2407:6c40:1500::/48 list=List_Unicom
 add address=2407:6c40:1600::/40 list=List_Unicom
 add address=2407:c080:304::/48 list=List_Unicom
 add address=2407:c080:1800::/37 list=List_Unicom
+add address=2407:d9c0::/32 list=List_Unicom
 add address=2408:8000::/48 list=List_Unicom
 add address=2408:8000:2::/47 list=List_Unicom
 add address=2408:8000:1000::/36 list=List_Unicom
