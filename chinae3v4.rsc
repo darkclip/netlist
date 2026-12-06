@@ -1380,8 +1380,7 @@ add address=203.119.192.0/18 list=List_ChinaE3
 add address=203.148.0.0/18 list=List_ChinaE3
 add address=203.148.64.0/21 list=List_ChinaE3
 add address=203.148.72.0/23 list=List_ChinaE3
-add address=203.148.75.0/24 list=List_ChinaE3
-add address=203.148.76.0/22 list=List_ChinaE3
+add address=203.148.79.0/24 list=List_ChinaE3
 add address=203.152.64.0/19 list=List_ChinaE3
 add address=203.192.1.0/24 list=List_ChinaE3
 add address=203.192.2.0/23 list=List_ChinaE3
