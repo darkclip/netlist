@@ -238,6 +238,7 @@ add address=43.248.98.0/24 list=List_ChinaE2
 add address=43.248.101.0/24 list=List_ChinaE2
 add address=43.248.112.0/22 list=List_ChinaE2
 add address=43.248.117.0/24 list=List_ChinaE2
+add address=43.248.128.0/24 list=List_ChinaE2
 add address=43.248.130.0/24 list=List_ChinaE2
 add address=43.248.132.0/24 list=List_ChinaE2
 add address=43.248.136.0/23 list=List_ChinaE2
@@ -821,6 +822,7 @@ add address=106.2.100.0/22 list=List_ChinaE2
 add address=106.2.104.0/21 list=List_ChinaE2
 add address=106.2.112.0/21 list=List_ChinaE2
 add address=106.3.139.0/24 list=List_ChinaE2
+add address=106.3.211.0/24 list=List_ChinaE2
 add address=106.11.0.0/16 list=List_ChinaE2
 add address=106.12.0.0/17 list=List_ChinaE2
 add address=106.12.128.0/18 list=List_ChinaE2
@@ -849,7 +851,7 @@ add address=110.42.0.0/21 list=List_ChinaE2
 add address=110.42.8.0/22 list=List_ChinaE2
 add address=110.42.12.0/23 list=List_ChinaE2
 add address=110.42.14.0/24 list=List_ChinaE2
-add address=110.42.16.0/23 list=List_ChinaE2
+add address=110.42.17.0/24 list=List_ChinaE2
 add address=110.42.128.0/17 list=List_ChinaE2
 add address=110.43.0.0/22 list=List_ChinaE2
 add address=110.43.216.0/21 list=List_ChinaE2
@@ -898,7 +900,8 @@ add address=112.74.0.0/16 list=List_ChinaE2
 add address=112.124.0.0/14 list=List_ChinaE2
 add address=113.18.0.0/16 list=List_ChinaE2
 add address=113.21.235.0/24 list=List_ChinaE2
-add address=113.31.192.0/18 list=List_ChinaE2
+add address=113.31.208.0/20 list=List_ChinaE2
+add address=113.31.224.0/19 list=List_ChinaE2
 add address=113.44.0.0/16 list=List_ChinaE2
 add address=113.45.0.0/18 list=List_ChinaE2
 add address=113.45.64.0/19 list=List_ChinaE2
@@ -2010,7 +2013,6 @@ add address=211.144.112.0/24 list=List_ChinaE2
 add address=211.144.114.0/23 list=List_ChinaE2
 add address=211.144.118.0/23 list=List_ChinaE2
 add address=211.144.120.0/21 list=List_ChinaE2
-add address=211.144.143.0/24 list=List_ChinaE2
 add address=211.144.159.0/24 list=List_ChinaE2
 add address=211.144.208.0/20 list=List_ChinaE2
 add address=211.147.4.0/22 list=List_ChinaE2
