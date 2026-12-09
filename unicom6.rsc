@@ -717,3 +717,4 @@ add address=240a:2001:1900::/40 list=List_Unicom
 add address=240a:2001:1a00::/39 list=List_Unicom
 add address=240a:2001:1c00::/38 list=List_Unicom
 add address=240a:c0c0::/32 list=List_Unicom
+add address=240c:409f:4::/46 list=List_Unicom

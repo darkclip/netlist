@@ -248,8 +248,6 @@ add address=45.126.120.0/22 list=List_Telecom
 add address=45.127.144.0/21 list=List_Telecom
 add address=45.250.40.0/22 list=List_Telecom
 add address=45.250.180.0/23 list=List_Telecom
-add address=45.250.184.0/23 list=List_Telecom
-add address=45.250.186.0/24 list=List_Telecom
 add address=45.251.8.0/22 list=List_Telecom
 add address=45.251.20.0/22 list=List_Telecom
 add address=45.251.88.0/21 list=List_Telecom
@@ -731,7 +729,6 @@ add address=103.183.124.0/23 list=List_Telecom
 add address=103.184.46.0/23 list=List_Telecom
 add address=103.186.108.0/23 list=List_Telecom
 add address=103.190.122.0/24 list=List_Telecom
-add address=103.191.242.0/23 list=List_Telecom
 add address=103.192.8.0/21 list=List_Telecom
 add address=103.192.16.0/20 list=List_Telecom
 add address=103.192.133.0/24 list=List_Telecom
@@ -907,7 +904,6 @@ add address=110.40.13.0/24 list=List_Telecom
 add address=110.40.14.0/23 list=List_Telecom
 add address=110.40.16.0/24 list=List_Telecom
 add address=110.42.15.0/24 list=List_Telecom
-add address=110.42.16.0/24 list=List_Telecom
 add address=110.42.18.0/23 list=List_Telecom
 add address=110.42.20.0/22 list=List_Telecom
 add address=110.42.24.0/21 list=List_Telecom
@@ -1387,7 +1383,6 @@ add address=120.44.0.0/15 list=List_Telecom
 add address=120.47.0.0/16 list=List_Telecom
 add address=120.49.200.0/21 list=List_Telecom
 add address=120.49.208.0/21 list=List_Telecom
-add address=120.49.248.0/21 list=List_Telecom
 add address=120.68.0.0/14 list=List_Telecom
 add address=120.92.0.0/18 list=List_Telecom
 add address=120.92.64.0/19 list=List_Telecom
@@ -1507,6 +1502,7 @@ add address=122.248.56.0/22 list=List_Telecom
 add address=123.49.192.0/23 list=List_Telecom
 add address=123.49.240.0/24 list=List_Telecom
 add address=123.49.242.0/23 list=List_Telecom
+add address=123.49.245.0/24 list=List_Telecom
 add address=123.52.0.0/14 list=List_Telecom
 add address=123.58.16.0/23 list=List_Telecom
 add address=123.58.19.0/24 list=List_Telecom
@@ -1894,7 +1890,7 @@ add address=193.119.17.0/24 list=List_Telecom
 add address=193.119.19.0/24 list=List_Telecom
 add address=193.119.20.0/23 list=List_Telecom
 add address=193.119.22.0/24 list=List_Telecom
-add address=193.119.25.0/24 list=List_Telecom
+add address=193.119.24.0/23 list=List_Telecom
 add address=193.119.28.0/23 list=List_Telecom
 add address=193.119.30.0/24 list=List_Telecom
 add address=198.208.17.0/24 list=List_Telecom
@@ -2439,6 +2435,7 @@ add address=218.240.185.0/24 list=List_Telecom
 add address=218.240.186.0/23 list=List_Telecom
 add address=218.240.188.0/22 list=List_Telecom
 add address=218.241.20.0/22 list=List_Telecom
+add address=218.241.112.0/24 list=List_Telecom
 add address=218.242.0.0/16 list=List_Telecom
 add address=218.244.0.0/19 list=List_Telecom
 add address=218.244.160.0/19 list=List_Telecom
