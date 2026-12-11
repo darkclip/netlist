@@ -197,7 +197,7 @@ add address=43.248.100.0/24 list=List_Telecom
 add address=43.248.102.0/23 list=List_Telecom
 add address=43.248.116.0/24 list=List_Telecom
 add address=43.248.118.0/23 list=List_Telecom
-add address=43.248.129.0/24 list=List_Telecom
+add address=43.248.128.0/23 list=List_Telecom
 add address=43.248.131.0/24 list=List_Telecom
 add address=43.248.133.0/24 list=List_Telecom
 add address=43.248.139.0/24 list=List_Telecom
@@ -247,6 +247,8 @@ add address=45.126.120.0/22 list=List_Telecom
 add address=45.127.144.0/21 list=List_Telecom
 add address=45.250.40.0/22 list=List_Telecom
 add address=45.250.180.0/23 list=List_Telecom
+add address=45.250.184.0/23 list=List_Telecom
+add address=45.250.186.0/24 list=List_Telecom
 add address=45.251.8.0/22 list=List_Telecom
 add address=45.251.20.0/22 list=List_Telecom
 add address=45.251.88.0/21 list=List_Telecom
@@ -728,6 +730,7 @@ add address=103.183.124.0/23 list=List_Telecom
 add address=103.184.46.0/23 list=List_Telecom
 add address=103.186.108.0/23 list=List_Telecom
 add address=103.190.122.0/24 list=List_Telecom
+add address=103.191.242.0/23 list=List_Telecom
 add address=103.192.8.0/21 list=List_Telecom
 add address=103.192.16.0/20 list=List_Telecom
 add address=103.192.133.0/24 list=List_Telecom
@@ -791,6 +794,7 @@ add address=103.220.124.0/22 list=List_Telecom
 add address=103.220.128.0/20 list=List_Telecom
 add address=103.220.144.0/21 list=List_Telecom
 add address=103.220.152.0/22 list=List_Telecom
+add address=103.220.156.0/23 list=List_Telecom
 add address=103.220.160.0/22 list=List_Telecom
 add address=103.221.143.0/24 list=List_Telecom
 add address=103.222.32.0/23 list=List_Telecom
@@ -1500,6 +1504,7 @@ add address=122.248.56.0/22 list=List_Telecom
 add address=123.49.192.0/23 list=List_Telecom
 add address=123.49.240.0/24 list=List_Telecom
 add address=123.49.242.0/23 list=List_Telecom
+add address=123.49.245.0/24 list=List_Telecom
 add address=123.52.0.0/14 list=List_Telecom
 add address=123.58.16.0/23 list=List_Telecom
 add address=123.58.19.0/24 list=List_Telecom

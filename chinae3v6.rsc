@@ -68,6 +68,7 @@ add address=2001:dd9::/48 list=List_ChinaE3
 add address=2001:df5:7800::/48 list=List_ChinaE3
 add address=2400:1160::/32 list=List_ChinaE3
 add address=2400:3200::/32 list=List_ChinaE3
+add address=2400:5a60:2::/48 list=List_ChinaE3
 add address=2400:6000::/32 list=List_ChinaE3
 add address=2400:7fc0::/40 list=List_ChinaE3
 add address=2400:7fc0:220::/44 list=List_ChinaE3
@@ -564,7 +565,6 @@ add address=2a04:3e01::/32 list=List_ChinaE3
 add address=2a04:3e02::/31 list=List_ChinaE3
 add address=2a04:3e04::/30 list=List_ChinaE3
 add address=2a05:1085::/32 list=List_ChinaE3
-add address=2a06:9801:20::/48 list=List_ChinaE3
 add address=2a0c:b641:573::/48 list=List_ChinaE3
 add address=2a0e:aa06:49f::/48 list=List_ChinaE3
 add address=2a0e:b107:740::/44 list=List_ChinaE3
