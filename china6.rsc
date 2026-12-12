@@ -1149,7 +1149,12 @@ add address=240a:a00e::/48 list=List_China
 add address=240a:a00e:100::/40 list=List_China
 add address=240a:a00f::/32 list=List_China
 add address=240a:a010::/28 list=List_China
-add address=240a:a020::/29 list=List_China
+add address=240a:a020::/30 list=List_China
+add address=240a:a024::/31 list=List_China
+add address=240a:a026::/32 list=List_China
+add address=240a:a027:1::/48 list=List_China
+add address=240a:a027:2::/47 list=List_China
+add address=240a:a027:190::/48 list=List_China
 add address=240a:a031::/32 list=List_China
 add address=240a:a032::/31 list=List_China
 add address=240a:a034::/30 list=List_China

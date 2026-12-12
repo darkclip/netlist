@@ -1045,7 +1045,7 @@ add address=103.78.126.0/23 list=List_China
 add address=103.78.228.0/22 list=List_China
 add address=103.79.24.0/22 list=List_China
 add address=103.79.200.0/22 list=List_China
-add address=103.79.228.0/23 list=List_China
+add address=103.79.229.0/24 list=List_China
 add address=103.81.4.0/22 list=List_China
 add address=103.81.48.0/22 list=List_China
 add address=103.81.120.0/22 list=List_China
@@ -1319,6 +1319,7 @@ add address=103.220.124.0/22 list=List_China
 add address=103.220.128.0/20 list=List_China
 add address=103.220.144.0/21 list=List_China
 add address=103.220.152.0/22 list=List_China
+add address=103.220.156.0/23 list=List_China
 add address=103.220.160.0/21 list=List_China
 add address=103.220.240.0/22 list=List_China
 add address=103.221.140.0/22 list=List_China
@@ -1647,6 +1648,7 @@ add address=111.235.180.0/23 list=List_China
 add address=111.235.182.0/24 list=List_China
 add address=112.0.0.0/10 list=List_China
 add address=112.64.0.0/14 list=List_China
+add address=112.73.118.0/24 list=List_China
 add address=112.74.0.0/16 list=List_China
 add address=112.80.0.0/12 list=List_China
 add address=112.96.0.0/13 list=List_China
@@ -3400,7 +3402,7 @@ add address=203.107.24.0/24 list=List_China
 add address=203.107.26.0/23 list=List_China
 add address=203.107.28.0/22 list=List_China
 add address=203.107.32.0/19 list=List_China
-add address=203.107.70.0/24 list=List_China
+add address=203.107.70.0/23 list=List_China
 add address=203.107.72.0/21 list=List_China
 add address=203.107.80.0/21 list=List_China
 add address=203.107.96.0/23 list=List_China

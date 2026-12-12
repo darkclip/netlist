@@ -2549,6 +2549,7 @@ add address=103.79.192.0/21 list=List_Foreign
 add address=103.79.204.0/22 list=List_Foreign
 add address=103.79.208.0/20 list=List_Foreign
 add address=103.79.224.0/22 list=List_Foreign
+add address=103.79.228.0/24 list=List_Foreign
 add address=103.79.230.0/23 list=List_Foreign
 add address=103.79.232.0/21 list=List_Foreign
 add address=103.79.240.0/20 list=List_Foreign
@@ -3675,7 +3676,7 @@ add address=103.220.88.0/22 list=List_Foreign
 add address=103.220.96.0/20 list=List_Foreign
 add address=103.220.112.0/21 list=List_Foreign
 add address=103.220.120.0/22 list=List_Foreign
-add address=103.220.156.0/22 list=List_Foreign
+add address=103.220.158.0/23 list=List_Foreign
 add address=103.220.168.0/21 list=List_Foreign
 add address=103.220.176.0/20 list=List_Foreign
 add address=103.220.192.0/19 list=List_Foreign
@@ -4382,7 +4383,15 @@ add address=111.235.192.0/18 list=List_Foreign
 add address=111.236.0.0/14 list=List_Foreign
 add address=111.240.0.0/12 list=List_Foreign
 add address=112.68.0.0/14 list=List_Foreign
-add address=112.72.0.0/15 list=List_Foreign
+add address=112.72.0.0/16 list=List_Foreign
+add address=112.73.0.0/18 list=List_Foreign
+add address=112.73.64.0/19 list=List_Foreign
+add address=112.73.96.0/20 list=List_Foreign
+add address=112.73.112.0/22 list=List_Foreign
+add address=112.73.116.0/23 list=List_Foreign
+add address=112.73.119.0/24 list=List_Foreign
+add address=112.73.120.0/21 list=List_Foreign
+add address=112.73.128.0/17 list=List_Foreign
 add address=112.75.0.0/16 list=List_Foreign
 add address=112.76.0.0/14 list=List_Foreign
 add address=112.104.0.0/14 list=List_Foreign
@@ -8342,7 +8351,6 @@ add address=203.107.16.0/22 list=List_Foreign
 add address=203.107.25.0/24 list=List_Foreign
 add address=203.107.64.0/22 list=List_Foreign
 add address=203.107.68.0/23 list=List_Foreign
-add address=203.107.71.0/24 list=List_Foreign
 add address=203.107.88.0/21 list=List_Foreign
 add address=203.107.98.0/23 list=List_Foreign
 add address=203.107.100.0/22 list=List_Foreign
