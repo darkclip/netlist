@@ -37,6 +37,7 @@ add address=2001:dc7:8000::/34 list=List_ChinaE3
 add address=2001:dc7:c000::/37 list=List_ChinaE3
 add address=2001:dc7:c800::/38 list=List_ChinaE3
 add address=2001:dc7:cc00::/40 list=List_ChinaE3
+add address=2001:dc7:cd01::/48 list=List_ChinaE3
 add address=2001:dc7:cd04::/46 list=List_ChinaE3
 add address=2001:dc7:cd08::/45 list=List_ChinaE3
 add address=2001:dc7:cd10::/45 list=List_ChinaE3
