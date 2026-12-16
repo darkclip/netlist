@@ -191,6 +191,7 @@ add address=43.230.221.0/24 list=List_ChinaE3
 add address=43.230.222.0/23 list=List_ChinaE3
 add address=43.231.167.0/24 list=List_ChinaE3
 add address=43.240.125.0/24 list=List_ChinaE3
+add address=43.241.49.0/24 list=List_ChinaE3
 add address=43.242.98.0/23 list=List_ChinaE3
 add address=43.242.252.0/22 list=List_ChinaE3
 add address=43.247.196.0/22 list=List_ChinaE3
@@ -471,6 +472,7 @@ add address=103.31.48.0/22 list=List_ChinaE3
 add address=103.31.200.0/22 list=List_ChinaE3
 add address=103.36.96.0/22 list=List_ChinaE3
 add address=103.36.174.0/23 list=List_ChinaE3
+add address=103.37.47.0/24 list=List_ChinaE3
 add address=103.38.76.0/24 list=List_ChinaE3
 add address=103.38.116.0/22 list=List_ChinaE3
 add address=103.39.204.0/22 list=List_ChinaE3
@@ -1017,6 +1019,7 @@ add address=122.144.172.0/23 list=List_ChinaE3
 add address=122.144.178.0/23 list=List_ChinaE3
 add address=122.144.180.0/22 list=List_ChinaE3
 add address=122.144.192.0/24 list=List_ChinaE3
+add address=122.144.194.0/24 list=List_ChinaE3
 add address=122.144.196.0/22 list=List_ChinaE3
 add address=122.144.200.0/22 list=List_ChinaE3
 add address=122.144.206.0/23 list=List_ChinaE3
@@ -1462,6 +1465,15 @@ add address=211.99.100.0/23 list=List_ChinaE3
 add address=211.99.102.0/24 list=List_ChinaE3
 add address=211.99.144.0/20 list=List_ChinaE3
 add address=211.99.190.0/23 list=List_ChinaE3
+add address=211.144.9.0/24 list=List_ChinaE3
+add address=211.144.10.0/24 list=List_ChinaE3
+add address=211.144.12.0/22 list=List_ChinaE3
+add address=211.144.16.0/22 list=List_ChinaE3
+add address=211.144.20.0/24 list=List_ChinaE3
+add address=211.144.22.0/24 list=List_ChinaE3
+add address=211.144.24.0/24 list=List_ChinaE3
+add address=211.144.27.0/24 list=List_ChinaE3
+add address=211.144.28.0/23 list=List_ChinaE3
 add address=211.144.109.0/24 list=List_ChinaE3
 add address=211.144.110.0/24 list=List_ChinaE3
 add address=211.144.112.0/24 list=List_ChinaE3

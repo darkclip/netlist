@@ -18,6 +18,7 @@ add address=8.138.70.0/24 list=List_Unicom
 add address=8.152.180.0/24 list=List_Unicom
 add address=8.155.198.0/24 list=List_Unicom
 add address=14.204.0.0/15 list=List_Unicom
+add address=14.255.16.0/24 list=List_Unicom
 add address=14.255.254.0/24 list=List_Unicom
 add address=27.0.128.0/24 list=List_Unicom
 add address=27.0.130.0/23 list=List_Unicom
@@ -966,7 +967,7 @@ add address=122.115.32.0/19 list=List_Unicom
 add address=122.136.0.0/13 list=List_Unicom
 add address=122.144.165.0/24 list=List_Unicom
 add address=122.144.193.0/24 list=List_Unicom
-add address=122.144.194.0/23 list=List_Unicom
+add address=122.144.195.0/24 list=List_Unicom
 add address=122.144.240.0/24 list=List_Unicom
 add address=122.156.0.0/14 list=List_Unicom
 add address=122.188.0.0/14 list=List_Unicom
@@ -1528,15 +1529,7 @@ add address=211.103.128.0/20 list=List_Unicom
 add address=211.103.144.0/21 list=List_Unicom
 add address=211.103.160.0/19 list=List_Unicom
 add address=211.103.192.0/18 list=List_Unicom
-add address=211.144.9.0/24 list=List_Unicom
-add address=211.144.10.0/24 list=List_Unicom
-add address=211.144.12.0/22 list=List_Unicom
-add address=211.144.16.0/22 list=List_Unicom
-add address=211.144.20.0/24 list=List_Unicom
-add address=211.144.22.0/24 list=List_Unicom
-add address=211.144.24.0/24 list=List_Unicom
-add address=211.144.27.0/24 list=List_Unicom
-add address=211.144.28.0/23 list=List_Unicom
+add address=211.144.0.0/19 list=List_Unicom
 add address=211.144.32.0/24 list=List_Unicom
 add address=211.144.34.0/23 list=List_Unicom
 add address=211.144.36.0/22 list=List_Unicom
@@ -1709,7 +1702,7 @@ add address=219.232.124.0/23 list=List_Unicom
 add address=219.232.126.0/24 list=List_Unicom
 add address=219.232.144.0/24 list=List_Unicom
 add address=219.232.160.0/19 list=List_Unicom
-add address=219.234.96.0/20 list=List_Unicom
+add address=219.234.96.0/19 list=List_Unicom
 add address=219.234.128.0/17 list=List_Unicom
 add address=219.235.32.0/19 list=List_Unicom
 add address=219.235.64.0/18 list=List_Unicom
