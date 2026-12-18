@@ -12,7 +12,9 @@ add address=2001:daa:2::/47 list=List_ChinaE3
 add address=2001:daa:4::/47 list=List_ChinaE3
 add address=2001:daa:6::/48 list=List_ChinaE3
 add address=2001:daa:9::/48 list=List_ChinaE3
-add address=2001:dc7::/45 list=List_ChinaE3
+add address=2001:dc7::/47 list=List_ChinaE3
+add address=2001:dc7:2::/48 list=List_ChinaE3
+add address=2001:dc7:4::/46 list=List_ChinaE3
 add address=2001:dc7:9::/48 list=List_ChinaE3
 add address=2001:dc7:c::/46 list=List_ChinaE3
 add address=2001:dc7:10::/44 list=List_ChinaE3
@@ -280,6 +282,7 @@ add address=2403:c80::/32 list=List_ChinaE3
 add address=2403:3140::/32 list=List_ChinaE3
 add address=2403:4300::/32 list=List_ChinaE3
 add address=2403:6a00::/32 list=List_ChinaE3
+add address=2403:8080:101::/48 list=List_ChinaE3
 add address=2403:8c00::/32 list=List_ChinaE3
 add address=2403:9b00:6000::/48 list=List_ChinaE3
 add address=2403:a200::/33 list=List_ChinaE3
@@ -506,7 +509,6 @@ add address=240a:a024::/31 list=List_ChinaE3
 add address=240a:a026::/32 list=List_ChinaE3
 add address=240a:a027:1::/48 list=List_ChinaE3
 add address=240a:a027:2::/47 list=List_ChinaE3
-add address=240a:a027:190::/48 list=List_ChinaE3
 add address=240a:a031::/32 list=List_ChinaE3
 add address=240a:a032::/31 list=List_ChinaE3
 add address=240a:a034::/30 list=List_ChinaE3
