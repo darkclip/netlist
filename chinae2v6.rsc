@@ -68,6 +68,7 @@ add address=2400:3200::/32 list=List_ChinaE2
 add address=2400:5a00::/32 list=List_ChinaE2
 add address=2400:5a60:2::/48 list=List_ChinaE2
 add address=2400:6000::/32 list=List_ChinaE2
+add address=2400:79c0:1604::/48 list=List_ChinaE2
 add address=2400:7fc0::/40 list=List_ChinaE2
 add address=2400:7fc0:220::/44 list=List_ChinaE2
 add address=2400:7fc0:240::/44 list=List_ChinaE2

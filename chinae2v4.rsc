@@ -737,7 +737,7 @@ add address=103.192.214.0/24 list=List_ChinaE2
 add address=103.196.64.0/24 list=List_ChinaE2
 add address=103.197.1.0/24 list=List_ChinaE2
 add address=103.197.228.0/22 list=List_ChinaE2
-add address=103.198.60.0/22 list=List_ChinaE2
+add address=103.198.62.0/23 list=List_ChinaE2
 add address=103.203.216.0/22 list=List_ChinaE2
 add address=103.204.72.0/22 list=List_ChinaE2
 add address=103.205.252.0/22 list=List_ChinaE2

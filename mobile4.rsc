@@ -956,7 +956,9 @@ add address=223.122.18.0/23 list=List_Mobile
 add address=223.122.20.0/22 list=List_Mobile
 add address=223.122.26.0/23 list=List_Mobile
 add address=223.122.29.0/24 list=List_Mobile
-add address=223.123.176.0/21 list=List_Mobile
+add address=223.123.176.0/22 list=List_Mobile
+add address=223.123.180.0/23 list=List_Mobile
+add address=223.123.182.0/24 list=List_Mobile
 add address=223.123.198.0/23 list=List_Mobile
 add address=223.123.206.0/23 list=List_Mobile
 add address=223.123.208.0/20 list=List_Mobile
