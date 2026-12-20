@@ -7289,3 +7289,4 @@ add address=c000::/3 list=List_Foreign
 add address=e000::/4 list=List_Foreign
 add address=f000::/5 list=List_Foreign
 add address=f800::/6 list=List_Foreign
+add address=fe00::/8 list=List_Foreign

@@ -12,9 +12,7 @@ add address=2001:daa:2::/47 list=List_ChinaE3
 add address=2001:daa:4::/47 list=List_ChinaE3
 add address=2001:daa:6::/48 list=List_ChinaE3
 add address=2001:daa:9::/48 list=List_ChinaE3
-add address=2001:dc7::/47 list=List_ChinaE3
-add address=2001:dc7:2::/48 list=List_ChinaE3
-add address=2001:dc7:4::/46 list=List_ChinaE3
+add address=2001:dc7::/45 list=List_ChinaE3
 add address=2001:dc7:9::/48 list=List_ChinaE3
 add address=2001:dc7:c::/46 list=List_ChinaE3
 add address=2001:dc7:10::/44 list=List_ChinaE3
