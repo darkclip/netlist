@@ -272,6 +272,7 @@ add address=52.82.164.0/22 list=List_Telecom
 add address=52.82.184.0/23 list=List_Telecom
 add address=52.82.188.0/23 list=List_Telecom
 add address=52.82.190.0/24 list=List_Telecom
+add address=52.130.93.0/24 list=List_Telecom
 add address=54.222.46.0/23 list=List_Telecom
 add address=54.222.48.0/21 list=List_Telecom
 add address=54.222.65.0/24 list=List_Telecom

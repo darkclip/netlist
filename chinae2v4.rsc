@@ -352,7 +352,15 @@ add address=52.82.176.0/21 list=List_ChinaE2
 add address=52.82.187.0/24 list=List_ChinaE2
 add address=52.82.192.0/18 list=List_ChinaE2
 add address=52.83.0.0/16 list=List_ChinaE2
-add address=52.130.0.0/15 list=List_ChinaE2
+add address=52.130.0.0/18 list=List_ChinaE2
+add address=52.130.64.0/20 list=List_ChinaE2
+add address=52.130.80.0/21 list=List_ChinaE2
+add address=52.130.88.0/22 list=List_ChinaE2
+add address=52.130.92.0/24 list=List_ChinaE2
+add address=52.130.94.0/23 list=List_ChinaE2
+add address=52.130.96.0/19 list=List_ChinaE2
+add address=52.130.128.0/17 list=List_ChinaE2
+add address=52.131.0.0/16 list=List_ChinaE2
 add address=54.222.0.0/19 list=List_ChinaE2
 add address=54.222.32.0/21 list=List_ChinaE2
 add address=54.222.45.0/24 list=List_ChinaE2
