@@ -324,7 +324,6 @@ add address=59.107.64.0/18 list=List_Telecom
 add address=59.108.0.0/16 list=List_Telecom
 add address=59.151.32.0/21 list=List_Telecom
 add address=59.151.40.0/22 list=List_Telecom
-add address=59.151.44.0/24 list=List_Telecom
 add address=59.151.46.0/23 list=List_Telecom
 add address=59.151.48.0/20 list=List_Telecom
 add address=59.152.36.0/24 list=List_Telecom

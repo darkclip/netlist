@@ -86,6 +86,7 @@ add address=43.248.101.0/24 list=List_Mobile
 add address=43.248.117.0/24 list=List_Mobile
 add address=43.248.130.0/24 list=List_Mobile
 add address=43.248.132.0/24 list=List_Mobile
+add address=43.248.134.0/23 list=List_Mobile
 add address=43.248.136.0/23 list=List_Mobile
 add address=43.248.138.0/24 list=List_Mobile
 add address=43.248.143.0/24 list=List_Mobile
@@ -617,7 +618,7 @@ add address=122.115.32.0/19 list=List_Mobile
 add address=122.144.240.0/24 list=List_Mobile
 add address=122.200.104.0/22 list=List_Mobile
 add address=122.200.120.0/22 list=List_Mobile
-add address=123.49.194.0/24 list=List_Mobile
+add address=123.49.194.0/23 list=List_Mobile
 add address=123.49.231.0/24 list=List_Mobile
 add address=123.49.245.0/24 list=List_Mobile
 add address=123.58.0.0/20 list=List_Mobile
