@@ -222,7 +222,6 @@ add address=2408:8310::/30 list=List_Unicom
 add address=2408:832a::/32 list=List_Unicom
 add address=2408:832e::/31 list=List_Unicom
 add address=2408:8330::/30 list=List_Unicom
-add address=2408:8338::/32 list=List_Unicom
 add address=2408:8340::/32 list=List_Unicom
 add address=2408:8344::/30 list=List_Unicom
 add address=2408:8348::/30 list=List_Unicom

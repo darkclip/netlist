@@ -47,7 +47,7 @@ add address=2400:7100::/32 list=List_China
 add address=2400:73e0::/32 list=List_China
 add address=2400:75aa::/32 list=List_China
 add address=2400:79c0:1600::/48 list=List_China
-add address=2400:79c0:1604::/48 list=List_China
+add address=2400:79c0:1604::/47 list=List_China
 add address=2400:7fc0::/40 list=List_China
 add address=2400:7fc0:220::/44 list=List_China
 add address=2400:7fc0:240::/44 list=List_China
@@ -288,7 +288,6 @@ add address=2403:6740::/48 list=List_China
 add address=2403:6a00::/32 list=List_China
 add address=2403:7580::/44 list=List_China
 add address=2403:7580:10::/46 list=List_China
-add address=2403:8080:101::/48 list=List_China
 add address=2403:8c00::/32 list=List_China
 add address=2403:9b00:2000::/48 list=List_China
 add address=2403:9b00:2400::/48 list=List_China
@@ -1023,6 +1022,7 @@ add address=2408:8a00:e000::/35 list=List_China
 add address=2408:8a01::/36 list=List_China
 add address=2408:8a02:b110::/44 list=List_China
 add address=2408:8a02:b120::/44 list=List_China
+add address=2408:8a03:ef00::/40 list=List_China
 add address=2408:8a04:8000::/36 list=List_China
 add address=2408:8a04:e000::/40 list=List_China
 add address=2408:8a05:6000::/35 list=List_China

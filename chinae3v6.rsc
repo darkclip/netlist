@@ -84,7 +84,6 @@ add address=2400:3200::/32 list=List_ChinaE3
 add address=2400:5a00::/32 list=List_ChinaE3
 add address=2400:5a60:2::/48 list=List_ChinaE3
 add address=2400:6000::/32 list=List_ChinaE3
-add address=2400:79c0:1604::/48 list=List_ChinaE3
 add address=2400:7fc0::/40 list=List_ChinaE3
 add address=2400:7fc0:220::/44 list=List_ChinaE3
 add address=2400:7fc0:240::/44 list=List_ChinaE3
@@ -294,7 +293,6 @@ add address=2403:c80::/32 list=List_ChinaE3
 add address=2403:3140::/32 list=List_ChinaE3
 add address=2403:4300::/32 list=List_ChinaE3
 add address=2403:6a00::/32 list=List_ChinaE3
-add address=2403:8080:101::/48 list=List_ChinaE3
 add address=2403:8c00::/32 list=List_ChinaE3
 add address=2403:9b00:6000::/48 list=List_ChinaE3
 add address=2403:a200::/33 list=List_ChinaE3
@@ -502,6 +500,7 @@ add address=2408:4040::/26 list=List_ChinaE3
 add address=2408:4080::/25 list=List_ChinaE3
 add address=2408:4100::/24 list=List_ChinaE3
 add address=2408:4200::/23 list=List_ChinaE3
+add address=2408:8338::/32 list=List_ChinaE3
 add address=2409:2000::/31 list=List_ChinaE3
 add address=2409:2002::/32 list=List_ChinaE3
 add address=2409:2003::/47 list=List_ChinaE3
