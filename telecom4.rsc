@@ -188,12 +188,11 @@ add address=43.247.100.0/22 list=List_Telecom
 add address=43.247.176.0/20 list=List_Telecom
 add address=43.247.244.0/22 list=List_Telecom
 add address=43.248.76.0/22 list=List_Telecom
-add address=43.248.96.0/24 list=List_Telecom
+add address=43.248.96.0/23 list=List_Telecom
 add address=43.248.99.0/24 list=List_Telecom
 add address=43.248.100.0/24 list=List_Telecom
 add address=43.248.102.0/23 list=List_Telecom
-add address=43.248.116.0/24 list=List_Telecom
-add address=43.248.118.0/23 list=List_Telecom
+add address=43.248.116.0/22 list=List_Telecom
 add address=43.248.128.0/23 list=List_Telecom
 add address=43.248.131.0/24 list=List_Telecom
 add address=43.248.133.0/24 list=List_Telecom
