@@ -4,7 +4,6 @@ remove [find list=List_Mobile]
 add address=2001:dc7:3::/48 list=List_Mobile
 add address=2001:dc7:fffb::/48 list=List_Mobile
 add address=2400:9020:f012::/47 list=List_Mobile
-add address=2400:95e0::/48 list=List_Mobile
 add address=2400:a860:1::/48 list=List_Mobile
 add address=2400:a860:2::/47 list=List_Mobile
 add address=2400:a860:4::/46 list=List_Mobile
