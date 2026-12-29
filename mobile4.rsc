@@ -78,6 +78,7 @@ add address=43.248.0.0/24 list=List_Mobile
 add address=43.248.2.0/23 list=List_Mobile
 add address=43.248.98.0/24 list=List_Mobile
 add address=43.248.101.0/24 list=List_Mobile
+add address=43.248.117.0/24 list=List_Mobile
 add address=43.248.130.0/24 list=List_Mobile
 add address=43.248.132.0/24 list=List_Mobile
 add address=43.248.134.0/23 list=List_Mobile
