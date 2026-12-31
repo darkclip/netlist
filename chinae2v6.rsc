@@ -113,6 +113,7 @@ add address=2400:dd00::/28 list=List_ChinaE2
 add address=2400:ee00:ffec::/46 list=List_ChinaE2
 add address=2400:ee00:fff0::/44 list=List_ChinaE2
 add address=2400:f6e0::/32 list=List_ChinaE2
+add address=2401:1200::/48 list=List_ChinaE2
 add address=2401:1320::/32 list=List_ChinaE2
 add address=2401:1d40:2::/47 list=List_ChinaE2
 add address=2401:1d40:4::/46 list=List_ChinaE2

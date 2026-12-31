@@ -116,7 +116,6 @@ add address=2400:ee00:ffe0::/45 list=List_Telecom
 add address=2400:ee00:ffe8::/46 list=List_Telecom
 add address=2401:800::/32 list=List_Telecom
 add address=2401:1160::/32 list=List_Telecom
-add address=2401:1200::/48 list=List_Telecom
 add address=2401:1d40::/47 list=List_Telecom
 add address=2401:1d40:f8::/45 list=List_Telecom
 add address=2401:1d40:100::/48 list=List_Telecom

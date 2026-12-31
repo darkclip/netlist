@@ -110,6 +110,7 @@ add address=2400:da00:400::/48 list=List_ChinaE3
 add address=2400:da00:404::/48 list=List_ChinaE3
 add address=2400:dd00::/28 list=List_ChinaE3
 add address=2400:f6e0::/32 list=List_ChinaE3
+add address=2401:1200::/48 list=List_ChinaE3
 add address=2401:1d40:2::/47 list=List_ChinaE3
 add address=2401:1d40:4::/46 list=List_ChinaE3
 add address=2401:1d40:8::/45 list=List_ChinaE3
