@@ -1056,6 +1056,7 @@ add address=124.202.0.0/17 list=List_Unicom
 add address=124.202.160.0/19 list=List_Unicom
 add address=124.202.192.0/18 list=List_Unicom
 add address=124.204.0.0/14 list=List_Unicom
+add address=124.240.80.0/20 list=List_Unicom
 add address=124.240.112.0/20 list=List_Unicom
 add address=124.240.128.0/18 list=List_Unicom
 add address=124.250.3.0/24 list=List_Unicom

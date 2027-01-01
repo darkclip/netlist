@@ -150,7 +150,7 @@ add address=27.0.168.0/21 list=List_Foreign
 add address=27.0.176.0/20 list=List_Foreign
 add address=27.0.192.0/21 list=List_Foreign
 add address=27.0.200.0/22 list=List_Foreign
-add address=27.0.216.0/21 list=List_Foreign
+add address=27.0.208.0/20 list=List_Foreign
 add address=27.0.224.0/19 list=List_Foreign
 add address=27.1.0.0/16 list=List_Foreign
 add address=27.2.0.0/15 list=List_Foreign
@@ -671,9 +671,7 @@ add address=43.249.128.0/21 list=List_Foreign
 add address=43.249.140.0/22 list=List_Foreign
 add address=43.249.148.0/22 list=List_Foreign
 add address=43.249.152.0/21 list=List_Foreign
-add address=43.249.160.0/21 list=List_Foreign
-add address=43.249.172.0/22 list=List_Foreign
-add address=43.249.176.0/20 list=List_Foreign
+add address=43.249.160.0/19 list=List_Foreign
 add address=43.249.196.0/22 list=List_Foreign
 add address=43.249.200.0/21 list=List_Foreign
 add address=43.249.208.0/20 list=List_Foreign
@@ -1061,7 +1059,10 @@ add address=49.124.0.0/14 list=List_Foreign
 add address=49.128.0.0/13 list=List_Foreign
 add address=49.136.0.0/14 list=List_Foreign
 add address=49.142.0.0/15 list=List_Foreign
-add address=49.144.0.0/12 list=List_Foreign
+add address=49.144.0.0/13 list=List_Foreign
+add address=49.152.0.0/15 list=List_Foreign
+add address=49.154.0.0/16 list=List_Foreign
+add address=49.156.0.0/14 list=List_Foreign
 add address=49.160.0.0/11 list=List_Foreign
 add address=49.192.0.0/12 list=List_Foreign
 add address=49.212.0.0/14 list=List_Foreign
@@ -2291,7 +2292,7 @@ add address=103.53.120.0/22 list=List_Foreign
 add address=103.53.127.0/24 list=List_Foreign
 add address=103.53.128.0/18 list=List_Foreign
 add address=103.53.192.0/20 list=List_Foreign
-add address=103.53.209.0/24 list=List_Foreign
+add address=103.53.208.0/23 list=List_Foreign
 add address=103.53.210.0/24 list=List_Foreign
 add address=103.53.212.0/22 list=List_Foreign
 add address=103.53.216.0/21 list=List_Foreign
@@ -3542,9 +3543,7 @@ add address=103.207.240.0/20 list=List_Foreign
 add address=103.208.0.0/21 list=List_Foreign
 add address=103.208.8.0/22 list=List_Foreign
 add address=103.208.16.0/20 list=List_Foreign
-add address=103.208.32.0/20 list=List_Foreign
-add address=103.208.52.0/22 list=List_Foreign
-add address=103.208.56.0/21 list=List_Foreign
+add address=103.208.32.0/19 list=List_Foreign
 add address=103.208.64.0/18 list=List_Foreign
 add address=103.208.128.0/17 list=List_Foreign
 add address=103.209.0.0/18 list=List_Foreign
@@ -7110,15 +7109,6 @@ add address=182.50.32.0/19 list=List_Foreign
 add address=182.50.64.0/19 list=List_Foreign
 add address=182.50.96.0/20 list=List_Foreign
 add address=182.50.128.0/17 list=List_Foreign
-add address=182.51.0.0/18 list=List_Foreign
-add address=182.51.64.0/19 list=List_Foreign
-add address=182.51.96.0/20 list=List_Foreign
-add address=182.51.112.0/23 list=List_Foreign
-add address=182.51.119.0/24 list=List_Foreign
-add address=182.51.120.0/23 list=List_Foreign
-add address=182.51.125.0/24 list=List_Foreign
-add address=182.51.126.0/23 list=List_Foreign
-add address=182.51.128.0/17 list=List_Foreign
 add address=182.52.0.0/15 list=List_Foreign
 add address=182.54.128.0/17 list=List_Foreign
 add address=182.55.0.0/16 list=List_Foreign
@@ -8757,7 +8747,6 @@ add address=211.89.228.0/23 list=List_Foreign
 add address=211.89.232.0/21 list=List_Foreign
 add address=211.89.240.0/20 list=List_Foreign
 add address=211.90.208.0/21 list=List_Foreign
-add address=211.91.112.0/21 list=List_Foreign
 add address=211.91.192.0/20 list=List_Foreign
 add address=211.91.208.0/21 list=List_Foreign
 add address=211.92.240.0/22 list=List_Foreign
@@ -8793,7 +8782,8 @@ add address=211.102.64.0/20 list=List_Foreign
 add address=211.102.96.0/19 list=List_Foreign
 add address=211.102.136.0/21 list=List_Foreign
 add address=211.102.152.0/22 list=List_Foreign
-add address=211.102.176.0/20 list=List_Foreign
+add address=211.102.176.0/21 list=List_Foreign
+add address=211.102.184.0/22 list=List_Foreign
 add address=211.102.194.0/23 list=List_Foreign
 add address=211.102.196.0/22 list=List_Foreign
 add address=211.102.200.0/21 list=List_Foreign
